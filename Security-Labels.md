@@ -1,4 +1,4 @@
-Security Labels are a construct we use to define which resources a scope has access to.
+Security Labels are a construct used to define which resources a scope has access to.
 
 | Scope | Security Labels |
 | ----- | ----------------|
