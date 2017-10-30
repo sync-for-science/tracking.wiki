@@ -1,1 +1,0 @@
-# Sync for Science Wiki
